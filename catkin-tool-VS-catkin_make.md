@@ -10,13 +10,13 @@ With `catkin`, it is easier to visualize concurrent builds, and, best of all, yo
 
 Instead of running this command:
 
-```
+``` bash
 - catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
 ```
 
 Run this:
 
-```
+``` bash
 + catkin create pkg beginner_tutorials --catkin-deps roscpp rospy std_msgs
 ```
 
