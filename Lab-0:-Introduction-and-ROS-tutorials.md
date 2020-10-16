@@ -31,6 +31,6 @@ catkin list                                # List the packages in the workspace
 After these operations, your workspace’s local directory structure would look like the following (to two levels deep):
 
 ``` bash 
-cd /tmp/quickstart_ws # Navigate to the workspace root
+cd ~/catkin_ws # Navigate to the workspace root
 tree -aL 2            # Show prebuild directory tree
 ```
