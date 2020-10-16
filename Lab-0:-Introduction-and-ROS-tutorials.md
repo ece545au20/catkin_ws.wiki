@@ -121,3 +121,6 @@ In order to clean the **build space** and **devel space** for the workspace, you
 ``` bash
 catkin clean
 ```
+
+## Cheat Sheet
+- [catkin tool cheat sheet](https://catkin-tools.readthedocs.io/en/latest/cheat_sheet.html)
