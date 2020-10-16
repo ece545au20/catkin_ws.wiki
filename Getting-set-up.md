@@ -17,9 +17,10 @@ We will be working with [ROS](http://wiki.ros.org) under the Ubuntu Linux operat
 
 - Log in to the Ubuntu Guest OS Use the login information below to sign in to Ubuntu.
 
-- Code Editor We recommend using [VSCode](https://code.visualstudio.com/).
-
 ``` bash
 User name: robot
 Password: prl_robot
 ```
+
+## VSCode
+- Code Editor We recommend using [VSCode](https://code.visualstudio.com/).
