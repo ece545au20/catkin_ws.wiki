@@ -58,7 +58,7 @@ Note that using SSH, you will not be able to access any GUIs.
 
 ## Terminator & Tmux
 ### Terminator
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2F1.bp.blogspot.com%2F-pBBJoLyOUbs%2FTi9BfXqRu7I%2FAAAAAAAADUk%2FUw-4Zy9pAQU%2Fw1200-h630-p-k-no-nu%2F2008-08-17-terminator.png&imgrefurl=https%3A%2F%2Fgnometerminator.blogspot.com%2Fp%2Fintroduction.html&tbnid=e0fCJ60bulyvJM&vet=12ahUKEwihto2ri7jsAhUEx54KHUsJA5AQMygAegUIARCjAQ..i&docid=dMB5zPHzlPlpBM&w=1200&h=630&q=terminator%20linux&ved=2ahUKEwihto2ri7jsAhUEx54KHUsJA5AQMygAegUIARCjAQ)
+![](https://community.linuxmint.com/img/screenshots/terminator.png)
 
 ## Teamviewer
 https://www.teamviewer.com/en-us/
