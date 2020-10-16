@@ -4,3 +4,6 @@ Welcome to the ECE545 Au20 wiki!
 - [[Getting set up]]
 - [[catkin tool VS catkin_make]]
 - [[Lab 1: Introduction and ROS tutorials]]
+
+## Week 2
+- [[Lab2: Clone Follower]]
