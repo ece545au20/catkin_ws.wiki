@@ -7,3 +7,5 @@ Welcome to the ECE545 Au20 wiki!
 
 ## Week 2
 - [[Lab2: Clone Follower]]
+- [[Interpreting rotations]]
+- [[Transform arithmetic]]
