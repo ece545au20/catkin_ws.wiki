@@ -1,9 +1,9 @@
 # Working Environment and Tools
 
 * Virtual Machine
+* VSCode
 * SSH
 * TeamViewer
-* VSCode
 
 ## Virtual Machine
 
@@ -35,3 +35,21 @@ Code Editor We recommend using [VSCode](https://code.visualstudio.com/).
   - [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
   - [CMake](https://marketplace.visualstudio.com/items?itemName=twxs.cmake)
 
+## ssh
+To SSH into a server, run:
+
+ssh username@HostIP
+
+Typing in your password may get tiresome. To set up passwordless authentication, generate a pair of SSH keys and copy them to your server:
+
+ssh-keygen # Press Enter to accept defaults, password is optional
+ssh-copy-id username@HostIP
+
+Even without having to type your password, it may be annoying to open multiple SSH windows. You can use tools like (tmux)[https://github.com/tmux/tmux/wiki] to maintain multiple virtual terminals within a single SSH session.
+
+- (More documentation on SSH)[https://github.com/hcrlab/wiki/blob/master/development_environment_setup/ssh.md]
+
+Note that using SSH, you will not be able to access any GUIs.
+
+## Teamviewer
+https://www.teamviewer.com/en-us/
