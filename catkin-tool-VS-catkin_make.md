@@ -8,6 +8,30 @@ There are two tools for using catkin: `catkin_make` and `catkin` (aka [catkin to
 The ROS tutorials assume you use `catkin_make`, but we recommend using `catkin`.
 With `catkin`, it is easier to visualize concurrent builds, and, best of all, you do not have to be in the root directory of your workspace to run `catkin build` (you do if you use `catkin_make`).
 
+Instead of running this command:
+
+```
+- catkin_create_pkg beginner_tutorials std_msgs rospy roscpp
+```
+
+Run this:
+
+```
++ catkin create pkg beginner_tutorials --catkin-deps roscpp rospy std_msgs
+```
+
+And from now on, never run this:
+
+```
+- catkin_make
+```
+
+Instead, whenever you see `catkin_make`, run this instead:
+
+```
++ catkin build
+```
+
 ## Initializing a New Workspace
 ``` bash
 source /opt/ros/melodic/setup.bash          # Source ROS indigo to use Catkin
