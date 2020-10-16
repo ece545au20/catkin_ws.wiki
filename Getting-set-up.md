@@ -58,8 +58,11 @@ Note that using SSH, you will not be able to access any GUIs.
 
 ## Terminator & Tmux
 ### Terminator
+- [Installation & Usage](https://www.2daygeek.com/terminator-linux-terminal-emulator-supports-multiple-terminals-in-one-window/)
 ![](https://community.linuxmint.com/img/screenshots/terminator.png)
 ### Tmux
-![](https://cdn.deliciousbrains.com/content/uploads/2019/09/25080124/new-tmux-session-on-local-machine-1.gif)
+- [How I Use tmux For Local Development](https://deliciousbrains.com/tmux-for-local-development/)
+- [HCR Lab tmux tutorial](https://github.com/hcrlab/wiki/wiki/Development-Environment%3A-tmux)
+![](https://cdn.deliciousbrains.com/content/uploads/2019/09/25080159/remote-tmux-with-second-window-1.png)
 ## Teamviewer
 https://www.teamviewer.com/en-us/
