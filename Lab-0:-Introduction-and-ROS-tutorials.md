@@ -34,3 +34,70 @@ After these operations, your workspace’s local directory structure would look 
 cd ~/catkin_ws # Navigate to the workspace root
 tree -aL 2            # Show prebuild directory tree
 ```
+```
+.
+├── .catkin_tools
+│   ├── CATKIN_IGNORE
+│   ├── profiles
+│   ├── README
+│   └── VERSION
+└── src
+    ├── pkg_a
+    ├── pkg_b
+    ├── pkg_c
+    └── pkg_d
+
+7 directories, 3 files
+```
+Now that there are some packages in the workspace, Catkin has something to build.
+
+## Building the Workspace
+Since the catkin workspace has already been initialized, you can call `catkin build` from any directory contained within it. If it had not been initialized, then `catkin build` would need to be called from the workspace root. Based on the default configuration, it will locate the packages in the **source space** and build each of them.
+``` bash
+catkin build                               # Build all packages in the workspace
+```
+Calling `catkin build` will generate `build` and `devel` directories (as described in the config summary above) and result in a directory structure like the following (up to one level deep):
+``` bash
+cd ~/catkin_ws # Navigate to the workspace root
+tree -aL 2            # Show postbuild directory tree
+```
+
+
+├── build
+│   ├── .built_by
+│   ├── catkin_tools_prebuild
+│   ├── .catkin_tools.yaml
+│   ├── pkg_a
+│   ├── pkg_b
+│   ├── pkg_c
+│   └── pkg_d
+├── .catkin_tools
+│   ├── CATKIN_IGNORE
+│   ├── profiles
+│   ├── README
+│   └── VERSION
+├── devel
+│   ├── .built_by
+│   ├── .catkin
+│   ├── env.sh -> ~/catkin_ws/devel/.private/catkin_tools_prebuild/env.sh
+│   ├── etc
+│   ├── lib
+│   ├── .private
+│   ├── setup.bash -> ~/catkin_ws/devel/.private/catkin_tools_prebuild/setup.bash
+│   ├── setup.sh -> ~/catkin_ws/devel/.private/catkin_tools_prebuild/setup.sh
+│   ├── _setup_util.py -> ~/catkin_ws/devel/.private/catkin_tools_prebuild/_setup_util.py
+│   ├── setup.zsh -> ~/catkin_ws/devel/.private/catkin_tools_prebuild/setup.zsh
+│   └── share
+├── logs
+│   ├── catkin_tools_prebuild
+│   ├── pkg_a
+│   ├── pkg_b
+│   ├── pkg_c
+│   └── pkg_d
+└── src
+    ├── pkg_a
+    ├── pkg_b
+    ├── pkg_c
+    └── pkg_d
+
+24 directories, 14 files
