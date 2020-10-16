@@ -49,7 +49,7 @@ ssh-keygen # Press Enter to accept defaults, password is optional
 ssh-copy-id username@HostIP
 ```
 
-Even without having to type your password, it may be annoying to open multiple SSH windows. You can use tools like (tmux)[https://github.com/tmux/tmux/wiki] to maintain multiple virtual terminals within a single SSH session.
+Even without having to type your password, it may be annoying to open multiple SSH windows. You can use tools like [tmux](https://github.com/tmux/tmux/wiki) to maintain multiple virtual terminals within a single SSH session.
 
 - (More documentation on SSH)[https://github.com/hcrlab/wiki/blob/master/development_environment_setup/ssh.md]
 
