@@ -3,7 +3,7 @@
 * Virtual Machine
 * VSCode
 * SSH
-* Terminator & Tmux
+* Terminator & Tmux (multiple re-sizable terminal panels in single window)
 * TeamViewer
 
 ## Virtual Machine
