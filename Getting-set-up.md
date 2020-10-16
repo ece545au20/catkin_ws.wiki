@@ -24,7 +24,7 @@ Password: prl_robot
 
 ## VSCode
 Code Editor We recommend using [VSCode](https://code.visualstudio.com/).
-- Useful extension.
+### Useful extension.
   - [Material Theme](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme)
   - [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
   - [Remote Development using SSH](https://code.visualstudio.com/docs/remote/ssh)
