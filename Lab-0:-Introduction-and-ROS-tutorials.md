@@ -17,6 +17,8 @@ catkin init                                 # Initialize it with a hidden marker
 ```
 
 ## Adding Packages to the Workspace
+In order to build software with Catkin, it needs to be added to the workspace’s **source space**. You can either download some existing packages, or create one or more empty ones. As shown above, the default path for a Catkin **source space** is ./src relative to the workspace root. A standard Catkin package is simply a directory with a `CMakeLists.txt` file and a `package.xml` file. For more information on Catkin packages see [*workspace mechanics*](https://catkin-tools.readthedocs.io/en/latest/mechanics.html). The shell interaction below shows the creation of four empty packages: `pkg_a`, `pkg_b`, `pkg_c`, and `pkg_d`:
+
 ``` bash
 cd /tmp/quickstart_ws/src                  # Navigate to the source space
 catkin create pkg pkg_a                    # Populate the source space with packages...
