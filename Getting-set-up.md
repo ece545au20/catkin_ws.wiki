@@ -25,13 +25,13 @@ Password: prl_robot
 ## VSCode
 Code Editor We recommend using [VSCode](https://code.visualstudio.com/).
 - Useful extension.
- - [Material Theme](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme)
- - [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
- - [Remote Development using SSH](https://code.visualstudio.com/docs/remote/ssh)
- - [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
- - [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
- - [Bracket Pair Colorizer 2](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer-2)
- - [highlight-icemode](https://marketplace.visualstudio.com/items?itemName=iceliu.highlight-icemode)
- - [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
- - [CMake](https://marketplace.visualstudio.com/items?itemName=twxs.cmake)
+  - [Material Theme](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme)
+  - [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+  - [Remote Development using SSH](https://code.visualstudio.com/docs/remote/ssh)
+  - [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
+  - [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
+  - [Bracket Pair Colorizer 2](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer-2)
+  - [highlight-icemode](https://marketplace.visualstudio.com/items?itemName=iceliu.highlight-icemode)
+  - [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
+  - [CMake](https://marketplace.visualstudio.com/items?itemName=twxs.cmake)
 
