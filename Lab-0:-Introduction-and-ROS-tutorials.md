@@ -15,3 +15,13 @@ $ mkdir -p ~/catkin_ws/src            # Make a new workspace and source space
 $ cd ~/catkin_ws                      # Navigate to the workspace root
 $ catkin init                                # Initialize it with a hidden marker file
 ```
+
+## Adding Packages to the Workspace
+``` bash
+cd /tmp/quickstart_ws/src                  # Navigate to the source space
+catkin create pkg pkg_a                    # Populate the source space with packages...
+catkin create pkg pkg_b
+catkin create pkg pkg_c --catkin-deps pkg_a
+catkin create pkg pkg_d --catkin-deps pkg_a pkg_b
+catkin list                                # List the packages in the workspace
+```
