@@ -59,6 +59,7 @@ Note that using SSH, you will not be able to access any GUIs.
 ## Terminator & Tmux
 ### Terminator
 ![](https://community.linuxmint.com/img/screenshots/terminator.png)
-
+### Tmux
+![](https://cdn.deliciousbrains.com/content/uploads/2019/09/25080204/remote-tmux-with-three-panes-1.png)
 ## Teamviewer
 https://www.teamviewer.com/en-us/
