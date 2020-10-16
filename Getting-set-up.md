@@ -35,15 +35,19 @@ Code Editor We recommend using [VSCode](https://code.visualstudio.com/).
   - [indent-rainbow](https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow)
   - [CMake](https://marketplace.visualstudio.com/items?itemName=twxs.cmake)
 
-## ssh
+## SSH
 To SSH into a server, run:
 
+``` bash
 ssh username@HostIP
+```
 
 Typing in your password may get tiresome. To set up passwordless authentication, generate a pair of SSH keys and copy them to your server:
 
+``` bash
 ssh-keygen # Press Enter to accept defaults, password is optional
 ssh-copy-id username@HostIP
+```
 
 Even without having to type your password, it may be annoying to open multiple SSH windows. You can use tools like (tmux)[https://github.com/tmux/tmux/wiki] to maintain multiple virtual terminals within a single SSH session.
 
