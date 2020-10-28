@@ -1,4 +1,4 @@
-In [Lab 14](https://github.com/cse481wi19/cse481wi19/wiki/Lab-14%3A-Odometry-and-rotations), we discussed how to interpret rotations.
+In [Interpreting rotations](https://github.com/ece545au20/catkin_ws/wiki/Interpreting-rotations), we discussed how to interpret rotations.
 This lab will expand on that and explain *transformations*, which combine rotation and translation.
 
 # Transformations
