@@ -88,7 +88,7 @@ We will visualize the above example with RViz.
 
 Create a demo called `transformation_demo.py`.
 
-```py
+```python
 #! /usr/bin/env python
 
 import math

@@ -31,30 +31,30 @@ Imagine a two coordinate frames, `A` and `B`. `B` is the same as `A`, but rotate
 
 - The Z-axes of the two frames are the same.
 - The XB, the unit X-axis `(1, 0, 0)` of `B`, is `(cos(30), sin(30), 0)` in the coordinates of `A`.
-- $Y_B$ is `(-sin(30), cos(30), 0)` in the coordinates of `A`.
+- Y<sub>B</sub> is `(-sin(30), cos(30), 0)` in the coordinates of `A`.
 
 ![untitled drawing](https://i.imgur.com/WdMOOa3.png)
 
-$^{A}{R}_B$
-
 We use a leading superscript to specify which coordinate frame a vector or matrix is expressed in.
 
-The rotation matrix $^{A}{R}_B$ specifies how frame `B` is rotated relative to frame `A`. The cool thing that makes rotation matrices so useful is that they are extremely easy to interpret. If there's only one thing you learn from this entire section, it's the sentence below:
+The rotation matrix <sup>A</sup>R<sub>B</sub> specifies how frame `B` is rotated relative to frame `A`.
+The cool thing that makes rotation matrices so useful is that they are extremely easy to interpret.
+If there's only one thing you learn from this entire section, it's the sentence below:
 
-**The columns of a rotation matrix $^{A}{R}_B$ are the unit X, Y, and Z vectors of `B`, expressed in the coordinate frame of `A`.**
+**The columns of a rotation matrix <sup>A</sup>R<sub>B</sub> are the unit X, Y, and Z vectors of `B`, expressed in the coordinate frame of `A`.**
 
-In our example with the frame rotated 30 degrees about the Z-axis, the rotation matrix $^{A}{R}_B$ is:
-
+In our example with the frame rotated 30 degrees about the Z-axis, the rotation matrix <sup>A</sup>R<sub>B</sub> is:
 ```
 | cos(30) -sin(30) 0 |
 | sin(30)  cos(30) 0 |
 | 0        0       1 |
 ```
 
-Notice that the first column, `cos(30), sin(30), 0`, is the same as $^{A}{X}_B$, and notice that the second column is $^{A}{Y}_B$. The third column is $[0, 0, 1]$, which tells you that the Z-axis of `B` is the same as the Z-axis of `A`.
+Notice that the first column, `cos(30), sin(30), 0`, is the same as <sup>A</sup>X<sub>B</sub>, and notice that the second column is <sup>A</sup>Y<sub>B</sub>.
+The third column is `0, 0, 1`, which tells you that the Z-axis of `B` is the same as the Z-axis of `A`.
 
-**Test your knowledge:** What rotation does this rotation matrix describe?
-
+**Test your knowledge:**
+What rotation does this rotation matrix describe?
 ```
 |  0.698, -0.707, 0.111 |
 |  0.698,  0.707, 0.111 |
@@ -62,7 +62,6 @@ Notice that the first column, `cos(30), sin(30), 0`, is the same as $^{A}{X}_B$,
 ```
 
 This matrix looks confusing at first, but once you think about it as columns of `B`, it makes more sense.
-
 - The unit X vector of B, `0.698, 0.698, -0.156`, points at a 45 degree angle in quadrant 1, but also points slightly downward.
 - The unit Y vector of B, `-0.707, 0.707, 0`, points at a 135 degree angle (quadrant 2) and is in the X-Y plane of `A`.
 - The unit Z vector of B, `0.111, 0.111, 0.988`, mostly points up (it is approximately `0, 0, 1`).
@@ -70,16 +69,21 @@ This matrix looks confusing at first, but once you think about it as columns of 
 Note that the columns of a rotation matrix must be of unit length.
 
 ## Quaternions
-
-Quaternions are 4-dimension complex numbers of the form `w + ix + jy + kz`, where *i*, *j*, and *k* are imaginary numbers such that *i2 = j2 = k2 = ijk = -1*. Quaternions have a number of advantages, including being easy to interpolate, avoiding gimbal lock, and being relatively compact. However, the main disadvantage is that they are hard to interpret.
+Quaternions are 4-dimension complex numbers of the form `w + ix + jy + kz`, where *i*, *j*, and *k* are imaginary numbers such that *i<sup>2</sup> = j<sup>2</sup> = k<sup>2</sup> = ijk = -1*.
+Quaternions have a number of advantages, including being easy to interpolate, avoiding gimbal lock, and being relatively compact.
+However, the main disadvantage is that they are hard to interpret.
 
 One key fact to keep in mind is that the unit quaternion is `w=1, x=0, y=0, z=0`.
 
 ## Converting between rotation matrices and quaternions
+In Python, use the `tf.transformations` module.
+In this module, quaternions are represented as vectors of the form `[x, y, z, w]`.
+Matrices are represented as a 4x4 numpy arrays.
+If you are not familiar with numpy, look up some tutorials, such as this [quickstart guide](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html).
 
-In Python, use the `tf.transformations` module. In this module, quaternions are represented as vectors of the form `[x, y, z, w]`. Matrices are represented as a 4x4 numpy arrays. If you are not familiar with numpy, look up some tutorials.
-
-`tf.transformations` uses 4x4 *homogeneous transform matrices*, which is a generalization of 3x3 *rotation matrices*. In a homogeneous transform matrix, the rotation matrix is embedded in the upper left corner. The 4th row and column are both `0, 0, 0, 1`.
+`tf.transformations` uses 4x4 *homogeneous transform matrices*, which is a generalization of 3x3 *rotation matrices*.
+In a homogeneous transform matrix, the rotation matrix is embedded in the upper left corner.
+The 4th row and column are both `0, 0, 0, 1`.
 
 ```python
 >>> import tf.transformations as tft
@@ -107,12 +111,14 @@ array([ 0.        ,  0.        ,  0.25882081,  0.96591925])
 ```
 
 # What's my yaw?
+Knowing about 3D rotations is great for perception and manipulation.
+However, for navigation purposes you can assume that the robot will stay upright on the ground, and that it will only rotate about the Z-axis.
+As a result, the only rotation parameter that matters to you for navigation is Θ, the rotation about the Z-axis.
+According to the [ROS coordinate conventions](http://www.ros.org/reps/rep-0103.html), positive Θ is counter-clockwise.
+To remember this, use the right-hand rule: point your thumb in the positive direction of the axis, and your fingers will curl in the positive direction of rotation.
 
-Knowing about 3D rotations is great for perception and manipulation. However, for navigation purposes you can assume that the robot will stay upright on the ground, and that it will only rotate about the Z-axis. As a result, the only rotation parameter that matters to you for navigation is  $\Theta$, the rotation about the Z-axis. According to the [ROS coordinate conventions](http://www.ros.org/reps/rep-0103.html), positive $\Theta$ is counter-clockwise. To remember this, use the right-hand rule: point your thumb in the positive direction of the axis, and your fingers will curl in the positive direction of rotation.
-
-To get $\Theta$, first convert your quaternion into a rotation matrix form:
-
-```python
+To get Θ, first convert your quaternion into a rotation matrix form:
+```py
 >>> q = Quaternion(x=0, y=0, z=-0.922528078753, w=-0.385929972809)
 >>> m = tft.quaternion_matrix([q.x, q.y, q.z, q.w])
 array([[-0.70211611, -0.71206247, -0.        ,  0.        ],
@@ -121,9 +127,11 @@ array([[-0.70211611, -0.71206247, -0.        ,  0.        ],
        [ 0.        ,  0.        ,  0.        ,  1.        ]])
 ```
 
-To find $\Theta$, all we need to do is figure out the rotation of the X-axis. We know that `Θ = atan(y/x)`, but this can be problematic when `x` is 0 or close to 0. Instead, we will use the [two-argument arctangent](https://en.wikipedia.org/wiki/Atan2) function:
+To find Θ, all we need to do is figure out the rotation of the X-axis.
+We know that `Θ = atan(y/x)`, but this can be problematic when `x` is 0 or close to 0.
+Instead, we will use the [two-argument arctangent](https://en.wikipedia.org/wiki/Atan2) function:
 
-```
+```python
 >>> import math
 >>> x = m[0, 0] # The x value of the x-axis (first column)
 -0.70211611
@@ -138,14 +146,13 @@ To find $\Theta$, all we need to do is figure out the rotation of the X-axis. We
 At this point, you will probably want to write a utility function called `quaternion_to_yaw(q)` that automates the above process.
 
 # Computing desired yaw
-
-A simple way to navigate to a desired location is to rotate towards the location, then drive straight. This assumes that there are no obstacles in the way.
+A simple way to navigate to a desired location is to rotate towards the location, then drive straight.
+This assumes that there are no obstacles in the way.
 
 Computing the angle you need to turn is straightforward:
-
 1. Given the desired location and the current location of the robot, compute the vector offset between them.
-2. Once again, use `math.atan2` to get the angle the robot should be pointing.
-3. Finally, subtract the desired angle from the robot's current angle. This is how much to rotate.
+1. Once again, use `math.atan2` to get the angle the robot should be pointing.
+1. Finally, subtract the desired angle from the robot's current angle. This is how much to rotate.
 
 ---
 
