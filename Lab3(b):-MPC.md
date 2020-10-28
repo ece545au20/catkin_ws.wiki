@@ -18,11 +18,11 @@
 
 ### Understanding Laser scanning data
 
-```bash
+``` bash
 $ rosmsg show sensor_msgs/LaserScan
 ```
 
-``` python
+``` yaml
 # Single scan from a planar laser range-finder
 #
 # If you have another ranging device with different behavior (e.g. a sonar
