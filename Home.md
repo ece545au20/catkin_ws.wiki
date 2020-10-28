@@ -14,3 +14,4 @@ Welcome to the ECE545 Au20 wiki!
 
 - [[Lab3(a): PID Controller]]
 - [[Lab3(b): MPC]]
+- [[Understanding Quaternion]]
