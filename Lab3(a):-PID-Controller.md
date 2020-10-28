@@ -2,7 +2,9 @@
 
 Watch this video: [PID For Driving](https://www.youtube.com/watch?v=4Y7zG48uHRo)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4Y7zG48uHRo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<video width="560" height="315" pid> 
+    <source src="https://www.youtube.com/embed/4Y7zG48uHRo"></source> 
+</video>
 
 ![image-20201028102651019](https://i.imgur.com/XBxDKfX.png)
 
@@ -15,11 +17,11 @@ Let’s use function `get_rot` function to generate roation matrix:
 ```python
 import numpy as np
 """
-	rotation matrix in 2D
+    rotation matrix in 2D
 """
 def get_rot(theta):
-		rot = np.array([[np.cos(theta),  -np.sin(theta)]
-             				[np.sin(theta),   np.cos(theta)]])
+    rot = np.array([[np.cos(theta),  -np.sin(theta)]
+                    [np.sin(theta),   np.cos(theta)]])
     return rot
 ```
 
@@ -48,16 +50,9 @@ Notation Note: (2D case, only considering rotation about z axis)
 
 - Transformation matrix of car B w.r.t world frame: 
 
-    <sup>w</sup>T<sub>A</sub> =    
+    <sup>w</sup>T<sub>A</sub> =    ![image-20201028123259512](https://i.imgur.com/0X9ohE8.png)
 
-    ​		| <sup>w</sup>R<sub>B</sub>  <sup>w</sup>t<sub>B</sub> |
-    ​		|  0    1 |
-
-    ​	=
-
-    ​		| cos(<sup>w</sup>θ<sub>B</sub>) -sin(<sup>w</sup>θ<sub>A</sub>)  <sup>w</sup>x<sub>B</sub> |
-    ​		| sin(<sup>w</sup>θ<sub>B</sub>)  cos(<sup>w</sup>θ<sub>A</sub>)  <sup>w</sup>y<sub>B</sub> |
-    ​		| 0          0        1  |
+    ​	=![image-20201028123359446](https://i.imgur.com/r6ORX3E.png)
 
 ### Steps to designing a controller
 
@@ -80,6 +75,8 @@ Notation Note: (2D case, only considering rotation about z axis)
 ![image-20201028105137355](https://i.imgur.com/WCbrNlI.png)
 
 ![image-20201028115615876](https://i.imgur.com/j64qiy9.png)
+
+![image-20201028123033543](https://i.imgur.com/ozRKy4Q.png)
 
 ![image-20201028120336854](https://i.imgur.com/tAeQmuU.png)
 
