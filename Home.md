@@ -11,7 +11,9 @@ Welcome to the ECE545 Au20 wiki!
 - [[Transform arithmetic]]
 
 ## Week 3
-
 - [[Lab3(a): PID Controller]]
 - [[Lab3(b): MPC]]
 - [[Understanding Quaternion]]
+
+## Week 4
+- [[Lab 4: Localization]]
