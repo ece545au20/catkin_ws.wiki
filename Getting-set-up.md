@@ -23,6 +23,10 @@ User name: robot
 Password: prl_robot
 ```
 
+## WSL on Windows
+
+Thanks for Miller’s contribution of this [WSL ROS Mushur Setup tutorial](https://github.com/msakmar/UW_EEP545-AU20_WSL2-ROS-Mushr-Setup)
+
 ## VSCode
 Code Editor We recommend using [VSCode](https://code.visualstudio.com/).
 ### Useful extension.
